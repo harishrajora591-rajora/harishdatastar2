@@ -22,3 +22,4 @@ function showTasks() {
     list.appendChild(li);
   });
 }
+print("hi")
